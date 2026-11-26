@@ -226,6 +226,16 @@ LLM 聚合层理论上最没护城河，OpenRouter 却在 5 个月里把月 toke
 - 仓库副本：[`posts/aibox.md`](posts/aibox.md)（图片见站点原页）
 - 取证日期：2026-11-17
 
+### [开放 spec、Ed25519 签名链、域验证注册表一样不缺，Source Code 却是 404：拆 cryptokey.im 的便携密文与四档 USDT 钱线](https://javis.im/analysis/cryptokey/)
+
+![cryptokey](https://javis.im/analysis/cryptokey/img/og.png)
+
+三框架合并（商业画布+对比横评+风险审计）：图片隐写+加密的便携站 cryptokey.im——React+Vite SPA + PWA、v1.6.17、JS bundle 1.66MB 带 sha384 integrity、sitemap 31 URL、CKX spec 与 at-rest 方案各 11 locale。开放工程面齐全：CKX Format Spec v1（Draft normative，2026-09-23，PBKDF2-SHA256 ≥600,000 轮、明文无 AAD、安全要求 S1-S6 含 MUST NOT 宣称 undetectable）、immutable test-vectors-v1.json、双 JSON Schema、Ed25519 license 签名链（公钥经 /v1/ckx/release 发布）、五层集成面（Deeplink/iframe/SDK/Light API/Schema 自注册）、域验证注册表（.well-known 上架，5 个 Verified 域名中三个实测 200）、/v1/ckx/health 直测 ok（SDK 0.6.0、deps kv/assets ok、degraded 空）+ 双语降级契约（离线解密不受影响）。但页脚 Source Code 指向 github.com/Codeislaw2049/CryptoKey，HTML+API 双实测 404，GitHub 三组搜索 0 结果；HN cryptokey.im 0 命中，Wayback 全站仅 1 条 2026-01-08 快照——格式透明≠实现透明。钱线五档：24h $2.99（设备绑定无登录，页面自标清缓存即失）/月 $9.99/季 $24.99/半年 $45.99/年 $79.99/Enterprise 定制，只收 USDT（BSC/TRX/ETH）、Strict No-Refund。风险五项：载体可检测与受陷端点无保护被站方自己写进 security policy（S6 同步禁宣称 undetectable，最大加分项）、bundle 4 个公共 CORS 代理用途未披露、Terms（更新日=取证日）把服务定义为 mnemonic/TOTP/key derivation 与首页隐写叙事不一致、Pro 授权链中心化与数据面去中心并存、对照三品类（密码管理器云托管/VeraCrypt 卷/steghide 无格式文档）差异落在便携密文+可验证工程。结论：规格先行、验证滞后——补上可达源码决定它是行业积木还是精致文档。评分卡复核 86/100，40 条来源四色标注、取证包 29 文件，防投毒扫描零注入命中。
+
+- 在线阅读（中文）：https://javis.im/analysis/cryptokey/ ｜ 英文版：https://javis.im/analysis/cryptokey/index-en
+- 仓库副本：[`posts/cryptokey.md`](posts/cryptokey.md)（图片见站点原页）
+- 取证日期：2026-11-26
+
 ## 关于
 
 - 站点：[javis.im](https://javis.im) ｜ 模型比价表：[javis.im/tools/model-pricing](https://javis.im/tools/model-pricing/)
