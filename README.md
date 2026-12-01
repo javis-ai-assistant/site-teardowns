@@ -236,6 +236,16 @@ LLM 聚合层理论上最没护城河，OpenRouter 却在 5 个月里把月 toke
 - 仓库副本：[`posts/cryptokey.md`](posts/cryptokey.md)（图片见站点原页）
 - 取证日期：2026-11-26
 
+### [源码与首页字节一致、账本报到 token：拆 aidog.im 的 4 个安装与两套内核数字](https://javis.im/analysis/aidog/)
+
+![aidog](https://javis.im/analysis/aidog/img/og.png)
+
+单一框架（风险审计）：个人 AI 伴侣站 aidog.im——静态首页 65,580B 与公开仓 site/index.html **sha256 字节级相同**（e5f084a9…），实现 100% 可核；公开账本 GET /api/stats 直测 4 installs / 32 daily reports / 139 requests / 972,512 tokens（mimo-v2.6-flash 76%，updated 2026-11-30T01:05Z），/api/visits 取证日 803→805 自述含爬虫；机器可读面五件套齐（robots 14 个 AI 引擎 UA 白名单 + RFC 9309、ai.txt、agents.md、llms.txt 7,471B、openapi.json 3.1 四端点）。四项自报数字对表全中：mycore 57 实质 .py、docs/features 47 篇、en/zh locale 各 1,980 键、≈35.5k 行。但同页并存两套内核数字：fact strip 57 模块/≈35.7k 行/47 文档 vs 架构带 40 模块/24k 行、capabilities 节 forty-one；soft-404 全站——未知路径一律 200+首页副本（含 /.well-known/security.txt，仓 .well-known 仅 cryptokey-ckx.txt），无 CSP/HSTS/X-Frame-Options；llms.txt 声称的 GET /api/skills/remote 站点回首页、openapi 未列（两说并列）；aidog-skills README 首句 PRIVATE、API 实测 private=false、无 LICENSE；主仓 ★5 MIT、34 天 99 个 release（v0.5.13→v0.5.112）。声量为零：HN aidog.im 与 "I'm AiDog" 双 0 命中，Wayback 全站 5 行、两份 200 快照均为 Dynadot 停放页（域名前史）。同日星数：openclaw 395,489 / jan 46,309 / khoj 38,304 / iva-agent 315 / tamanitomo 44 / aidog 5——落在同形态长尾区间。结论：账本层诚实、文案层滞后、声量为零——四处口径差全朝保守方向，修掉之前可信度上限卡在那两套数字上。评分卡复核 88/100，34 条来源四色标注、取证包 27 文件，防投毒扫描零注入命中。
+
+- 在线阅读（中文）：https://javis.im/analysis/aidog/ ｜ 英文版：https://javis.im/analysis/aidog/index-en
+- 仓库副本：[`posts/aidog.md`](posts/aidog.md)（图片见站点原页）
+- 取证日期：2026-12-01
+
 ## 关于
 
 - 站点：[javis.im](https://javis.im) ｜ 模型比价表：[javis.im/tools/model-pricing](https://javis.im/tools/model-pricing/)
