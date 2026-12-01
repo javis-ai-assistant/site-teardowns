@@ -236,15 +236,12 @@ LLM 聚合层理论上最没护城河，OpenRouter 却在 5 个月里把月 toke
 - 仓库副本：[`posts/cryptokey.md`](posts/cryptokey.md)（图片见站点原页）
 - 取证日期：2026-11-26
 
-### [源码与首页字节一致、账本报到 token：拆 aidog.im 的 4 个安装与两套内核数字](https://javis.im/analysis/aidog/)
-
+### [口径差修完、数字全对树：拆 aidog.im 的字节级源码、token 账本与仍未动的零声量](https://javis.im/analysis/aidog/)
 ![aidog](https://javis.im/analysis/aidog/img/og.png)
-
-单一框架（风险审计）：个人 AI 伴侣站 aidog.im——静态首页 65,580B 与公开仓 site/index.html **sha256 字节级相同**（e5f084a9…），实现 100% 可核；公开账本 GET /api/stats 直测 4 installs / 32 daily reports / 139 requests / 972,512 tokens（mimo-v2.6-flash 76%，updated 2026-11-30T01:05Z），/api/visits 取证日 803→805 自述含爬虫；机器可读面五件套齐（robots 14 个 AI 引擎 UA 白名单 + RFC 9309、ai.txt、agents.md、llms.txt 7,471B、openapi.json 3.1 四端点）。四项自报数字对表全中：mycore 57 实质 .py、docs/features 47 篇、en/zh locale 各 1,980 键、≈35.5k 行。但同页并存两套内核数字：fact strip 57 模块/≈35.7k 行/47 文档 vs 架构带 40 模块/24k 行、capabilities 节 forty-one；soft-404 全站——未知路径一律 200+首页副本（含 /.well-known/security.txt，仓 .well-known 仅 cryptokey-ckx.txt），无 CSP/HSTS/X-Frame-Options；llms.txt 声称的 GET /api/skills/remote 站点回首页、openapi 未列（两说并列）；aidog-skills README 首句 PRIVATE、API 实测 private=false、无 LICENSE；主仓 ★5 MIT、34 天 99 个 release（v0.5.13→v0.5.112）。声量为零：HN aidog.im 与 "I'm AiDog" 双 0 命中，Wayback 全站 5 行、两份 200 快照均为 Dynadot 停放页（域名前史）。同日星数：openclaw 395,489 / jan 46,309 / khoj 38,304 / iva-agent 315 / tamanitomo 44 / aidog 5——落在同形态长尾区间。结论：账本层诚实、文案层滞后、声量为零——四处口径差全朝保守方向，修掉之前可信度上限卡在那两套数字上。评分卡复核 88/100，34 条来源四色标注、取证包 27 文件，防投毒扫描零注入命中。
-
+单一框架（风险审计）：个人 AI 伴侣站 aidog.im——首页 65,575B 与仓 site/index.html sha256 相同（e9b04c78…）；v0.5.113（2026-12-01）release notes 以 Site honesty 小节列出站面修复，实测全部成立：未知路径 404 + 2,557B 独立页（正文 This is a real 404, not a copy of the homepage）、security.txt RFC 9116（Contact=GitHub security advisories、Expires 2027-12-01）、HSTS+XFO+XPCDP 补齐（CSP 有意缺席，site/_headers 注释写明理由 theatre, not a control）、五个自报数字全对树（3243/3243 tests、57 modules、47 docs、≈36.4k LOC、2000 locale keys——实测 mycore 57 实质 .py、docs/features 47、en/zh 各 2,000 键全中）、llms.txt skills/remote 钉回 127.0.0.1:19167（the local console, not this site）且站点路径 404、skills 仓 README=Public repository + MIT LICENSE。账本 /api/stats：4 installs、139 requests、972,512 tokens（停在 11-30，取证日无新报告）；/api/visits 816。未动的声量层：HN aidog.im 与 "I'm AiDog" 双 0、Wayback 仍 5 行（两份 200 均 Dynadot 停放页）、主仓 ★5、GitHub 搜 aidog 首名 mogoweb/AIDog ★125 系同名他项目。同日星数：openclaw 395,489 / jan 46,309 / khoj 38,304 / iva-agent 315 / tamanitomo 44 / aidog 5。结论：机制已立、声量未动——可核性一周可补，第一批引用它的人不能。评分卡复核 89/100，35 条来源四色标注、取证包 51 文件，防投毒扫描零注入命中。
 - 在线阅读（中文）：https://javis.im/analysis/aidog/ ｜ 英文版：https://javis.im/analysis/aidog/index-en
 - 仓库副本：[`posts/aidog.md`](posts/aidog.md)（图片见站点原页）
-- 取证日期：2026-12-01
+- 取证日期：2026-12-01–02
 
 ## 关于
 
